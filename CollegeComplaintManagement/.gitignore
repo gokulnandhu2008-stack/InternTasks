@@ -1,0 +1,13 @@
+@"
+# Dependencies
+**/node_modules/
+
+# Environment files (keep secrets private)
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build files
+**/dist/
+**/build/
+"@ | Set-Content .gitignore

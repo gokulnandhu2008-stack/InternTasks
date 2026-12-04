@@ -1,0 +1,18 @@
+# Dependencies
+**/node_modules/
+
+# Environment files
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build folders
+**/dist/
+**/build/
+
+# Local Git metadata backup
+/CollegeComplaintManagement-git-backup/
+
+# Local Git history backups
+/CollegeComplaintManagement-git-backup/
+/calculator-git-backup/
